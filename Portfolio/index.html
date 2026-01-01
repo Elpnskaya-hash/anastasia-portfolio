@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Русавец Анастасия — Графический дизайнер</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon"> <!-- Убедись, что favicon находится в папке images -->
+</head>
+<body>
+
+    <!-- Шапка (Header) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Русавец Анастасия</h1>
+                <p>графический дизайнер</p>
+            </div>
+           <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#prices">Цены</a></li> <!-- Новый пункт меню -->
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contact">Связаться</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Приветственный блок (Hero) -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1>Упакую ваш бизнес в <span>продающий дизайн</span>. <br>Гарантирую <span>качество</span> и соблюдение <span>сроков</span>.</h1>
+            <p class="subtitle">Дизайн без нервов: от идеи до макета — с полным погружением в вашу задачу.</p>
+        </div>
+    </section>
+
+    <!-- Блок «Обо мне» (обновленный) -->
+    <section id="about" class="about-services">
+        <div class="container">
+            <h2>Немного обо мне</h2>
+            
+            <div class="about-flex-wrapper">
+                <div class="about-text-content">
+                    <p>Добро пожаловать! Меня зовут Анастасия, и последние 3 года я создаю графику, которая не просто украшает, а решает конкретные бизнес-задачи.</p>
+                    <p>Я верю, что сильный дизайн — это инвестиция. Работаю на результат и соблюдаю сроки.</p>
+                </div>
+                <img src="images/твое_фото.jpg" alt="Анастасия Русавец - графический дизайнер" class="profile-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок «Услуги и экспертиза» -->
+    <section id="services" class="about-services">
+        <div class="container">
+            <h2>Мои услуги и экспертиза</h2>
+            
+            <div class="services-cards">
+                <!-- Каждая карточка услуги теперь имеет data-modal-target для JavaScript -->
+                <div class="service-card" data-modal-target="logo">
+                    <img src="images/Логотип.png" alt="Иконка Логотип" class="service-icon">
+                    <h3>Логотип</h3>
+                    <p>Создам уникальный логотип, отражающий суть вашего бренда.</p>
+                </div>
+                <div class="service-card" data-modal-target="brandbook">
+                    <img src="images/Брендбук.png" alt="Иконка Брендбук" class="service-icon">
+                    <h3>Брендбук</h3>
+                    <p>Разработаю полный фирменный стиль и правила его использования.</p>
+                </div>
+                <div class="service-card" data-modal-target="social-covers">
+                    <img src="images/Обложки для соцсетей.png" alt="Иконка Обложки для соцсетей" class="service-icon">
+                    <h3>Обложки для соцсетей</h3>
+                    <p>Привлеките внимание яркими обложками для VK, Instagram* и других платформ.</p>
+                </div>
+                <div class="service-card" data-modal-target="marketplace-cards">
+                    <img src="images/Карточки для маркетплейсов.png" alt="Иконка Карточки для маркетплейсов" class="service-icon">
+                    <h3>Карточки для маркетплейсов</h3>
+                    <p>Увеличу кликабельность и продажи с помощью продающих карточек.</p>
+                </div>
+                <div class="service-card" data-modal-target="presentations">
+                    <img src="images/Презентации.png" alt="Иконка Презентации" class="service-icon">
+                    <h3>Презентации</h3>
+                    <p>Разработаю стильные и убедительные презентации для вашего бизнеса.</p>
+                </div>
+                <div class="service-card" data-modal-target="posters">
+                    <img src="images/Афиши.png" alt="Иконка Афиши" class="service-icon">
+                    <h3>Афиши</h3>
+                    <p>Создам креативные афиши, которые привлекут максимальное внимание.</p>
+                </div>
+                <div class="service-card" data-modal-target="ai-photoshoot">
+                    <img src="images/AI-фотосет.png" alt="Иконка AI-фотосет" class="service-icon">
+                    <h3>AI-фотосет</h3>
+                    <p>Инновационные фотосеты с использованием ИИ для уникального визуала.</p>
+                </div>
+                <div class="service-card" data-modal-target="ai-video">
+                    <img src="images/AI-видеоролик.png" alt="Иконка AI-видеоролик" class="service-icon">
+                    <h3>AI-видеоролик</h3>
+                    <p>Создам динамичные видеоролики с помощью искусственного интеллекта.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок «Цены» -->
+    <section id="prices" class="prices">
+        <div class="container">
+            <h2>Цены на услуги</h2>
+
+            <div class="prices-grid">
+
+                <div class="price-category">
+                    <h3>1. ЛОГОТИП</h3>
+                    <div class="price-card">
+                        <h4>Basic</h4>
+                        <p class="price-value">от 3 000 ₽</p>
+                        <ul>
+                            <li>2 концепции</li>
+                            <li>2 раунда правок</li>
+                            <li>финальные файлы (PNG, JPG)</li>
+                        </ul>
+                        <p class="tagline">👉 Подходит для небольших проектов и старта</p>
+                    </div>
+                    <div class="price-card featured"> <!-- Добавлен класс featured для выделения -->
+                        <h4>Pro ⭐️</h4>
+                        <p class="price-value">от 7 000 ₽</p>
+                        <ul>
+                            <li>3–4 концепции</li>
+                            <li>доработки по мелким правкам</li>
+                            <li>цветная + монохромная версии</li>
+                        </ul>
+                        <p class="tagline">👉 Самый популярный вариант</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Brand</h4>
+                        <p class="price-value">от 11 000 ₽</p>
+                        <ul>
+                            <li>логотип + базовый фирменный стиль</li>
+                            <li>цветовая палитра</li>
+                            <li>рекомендации по использованию</li>
+                        </ul>
+                        <p class="tagline">👉 Для тех, кто хочет целостный визуал</p>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>2. БРЕНДБУК</h3>
+                    <div class="price-card">
+                        <h4>Mini</h4>
+                        <p class="price-value">от 15 000 ₽</p>
+                        <ul>
+                            <li>логотип</li>
+                            <li>цветовая палитра</li>
+                            <li>шрифты</li>
+                            <li>базовые правила использования</li>
+                        </ul>
+                        <p class="tagline">👉 Для небольших брендов и старта</p>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Standard ⭐️</h4>
+                        <p class="price-value">от 25 000 ₽</p>
+                        <ul>
+                            <li>визуальная система</li>
+                            <li>правила логотипа</li>
+                            <li>цвета и типографика</li>
+                            <li>примеры носителей</li>
+                        </ul>
+                        <p class="tagline">👉 Самый востребованный вариант</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Full</h4>
+                        <p class="price-value">от 45 000 ₽</p>
+                        <ul>
+                            <li>расширенный бренд-гайд</li>
+                            <li>соцсети</li>
+                            <li>единый стиль бренда</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>3. ОБЛОЖКА ДЛЯ СОЦСЕТЕЙ</h3>
+                    <div class="price-card">
+                        <h4>Single</h4>
+                        <p class="price-value">от 2 000 ₽</p>
+                        <ul>
+                            <li>1 обложка</li>
+                            <li>адаптация под платформу</li>
+                        </ul>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Pack ⭐️</h4>
+                        <p class="price-value">от 5 000 ₽</p>
+                        <ul>
+                            <li>3 обложки</li>
+                            <li>единый стиль</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Series</h4>
+                        <p class="price-value">от 9 000 ₽</p>
+                        <ul>
+                            <li>6–9 обложек</li>
+                            <li>визуальная система для профиля</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>4. КАРТОЧКИ ДЛЯ МАРКЕТПЛЕЙСОВ</h3>
+                    <div class="price-card">
+                        <h4>1 карточка</h4>
+                        <p class="price-value">от 2 500 ₽</p>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>5 карточек ⭐️</h4>
+                        <p class="price-value">от 10 000 ₽</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>10 карточек</h4>
+                        <p class="price-value">от 18 000 ₽</p>
+                        <ul>
+                            <li>дизайн</li>
+                            <li>акценты на УТП</li>
+                            <li>адаптация под маркетплейс</li>
+                        </ul>
+                        <p class="tagline">👉 Для роста конверсии и продаж</p>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>5. ПРЕЗЕНТАЦИЯ</h3>
+                    <div class="price-card">
+                        <h4>Basic</h4>
+                        <p class="price-value">от 6 000 ₽</p>
+                        <ul>
+                            <li>до 10 слайдов</li>
+                            <li>аккуратный дизайн</li>
+                        </ul>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Business ⭐️</h4>
+                        <p class="price-value">от 10 000 ₽</p>
+                        <ul>
+                            <li>структура + дизайн</li>
+                            <li>визуальная логика</li>
+                            <li>единый стиль</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Pitch</h4>
+                        <p class="price-value">от 18 000 ₽</p>
+                        <ul>
+                            <li>продающий сценарий</li>
+                            <li>для клиентов / инвесторов</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>6. АФИША</h3>
+                    <div class="price-card">
+                        <h4>Standard</h4>
+                        <p class="price-value">от 5 000 ₽</p>
+                        <ul>
+                            <li>1 формат</li>
+                            <li>онлайн</li>
+                        </ul>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Pro ⭐️</h4>
+                        <p class="price-value">от 10 000 ₽</p>
+                        <ul>
+                            <li>несколько форматов</li>
+                            <li>адаптации</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Event</h4>
+                        <p class="price-value">от 30 000 ₽</p>
+                        <ul>
+                            <li>серия афиш</li>
+                            <li>единый стиль события</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>7. AI-ФОТОСЕТ</h3>
+                    <div class="price-card">
+                        <h4>Lite</h4>
+                        <p class="price-value">от 4 000 ₽</p>
+                        <ul>
+                            <li>5 изображений</li>
+                        </ul>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Pro ⭐️</h4>
+                        <p class="price-value">от 8 000 ₽</p>
+                        <ul>
+                            <li>10–15 изображений</li>
+                            <li>стиль под бренд</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Editorial</h4>
+                        <p class="price-value">от 15 000 ₽</p>
+                        <ul>
+                            <li>fashion / lifestyle</li>
+                            <li>уникальный визуал</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="price-category">
+                    <h3>8. AI-ВИДЕОРОЛИК</h3>
+                    <div class="price-card">
+                        <h4>Short</h4>
+                        <p class="price-value">от 6 000 ₽</p>
+                        <ul>
+                            <li>до 10 секунд</li>
+                            <li>формат соцсетей</li>
+                        </ul>
+                    </div>
+                    <div class="price-card featured">
+                        <h4>Reels / Ads ⭐️</h4>
+                        <p class="price-value">от 12 000 ₽</p>
+                        <ul>
+                            <li>сценарий</li>
+                            <li>динамика</li>
+                            <li>вертикальный формат</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Cinematic</h4>
+                        <p class="price-value">от 50 000 ₽</p>
+                        <ul>
+                            <li>премиальный стиль</li>
+                            <li>бренд-визуал</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div> <!-- /prices-grid -->
+
+        </div>
+    </section>
+
+    <!-- Блок «Контакты / Форма» -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Связаться</h2>
+            <form action="https://formspree.io/f/xjgvjeaw" method="POST">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="email" name="email" placeholder="Ваш Email" required>
+                <textarea name="message" placeholder="Описание задачи" rows="5" required name="message"></textarea>
+                <button type="submit">Отправить</button>
+            </form>
+            <div class="contact-info">
+                <p>Telegram: <a href="https://t.me/asy_nast" target="_blank">@asy_nast</a></p>
+                <p>Email: <a href="mailto:rusavets@outlook.com">rusavets@outlook.com</a></p>
+            </div>
+        </div>
+    </section>
+
+   <!-- Футер -->
+    <footer class="footer">
+        <div class="container footer-centered"> <!-- Добавлен класс footer-centered -->
+            <p>Email: <a href="mailto:rusavets@outlook.com">rusavets@outlook.com</a></p>
+            <p>Анастасия</p>
+            <p>© 2025</p>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Подать заявку" (Sticky) -->
+    <a href="#contact" class="button sticky-button">Подать заявку</a>
+
+    <!-- HTML-структура модального окна -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <div id="modalGallery" class="modal-gallery">
+                <!-- Здесь будут динамически загружаться изображения -->
+            </div>
+        </div>
+    </div>
+    <!-- Конец HTML-структуры модального окна -->
+
+    <script src="script.js"></script>
+</body>
+</html>
